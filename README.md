@@ -61,8 +61,8 @@ I build robots that **learn from data without giving up the guarantees of contro
 ## 📄 Publications
 
 **Journal**
-- **S. Park** and S. Lee, “State Observer-Based Physics-Informed Machine Learning for Leader-Following Tracking Control of Mobile Robot,” *ISA Transactions*, vol. 146, pp. 582–591, 2024.
-- S. Han, **S. Park**, and S. Lee, “Sampled-Data-Based Iterative Cost-Learning Model Predictive Control for T–S Fuzzy Systems,” *IEEE Trans. Systems, Man, and Cybernetics: Systems*, vol. 54, no. 8, pp. 4701–4712, 2024.
+- **S. Park** and S. Lee, “State Observer-Based Physics-Informed Machine Learning for Leader-Following Tracking Control of Mobile Robot,” *ISA Transactions*, vol. 146, pp. 582–591, 2024. **(IF: 6.6, JCR Top 5%)**
+- S. Han, **S. Park**, and S. Lee, “Sampled-Data-Based Iterative Cost-Learning Model Predictive Control for T–S Fuzzy Systems,” *IEEE Trans. Systems, Man, and Cybernetics: Systems*, vol. 54, no. 8, pp. 4701–4712, 2024. **(IF: 8.4, JCR Top 5%)**
 - **S. Park**, S. Jo, and S. Lee, “LSTM-Based Imitation Learning of Robot Manipulator Using Impedance Control,” *J. Institute of Control, Robotics and Systems*, vol. 29, no. 2, pp. 107–112, 2023.
 
 **Conference**
