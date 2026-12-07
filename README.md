@@ -43,6 +43,19 @@ I build robots that **learn from data without giving up the guarantees of contro
 </tr>
 </table>
 
+## 🚤 Industry project
+
+<table>
+<tr>
+<td width="40%" valign="top"><a href="https://github.com/sejunpark07/usv-autonomous-navigation-gcs"><img src="https://raw.githubusercontent.com/sejunpark07/usv-autonomous-navigation-gcs/main/assets/sea_trials.gif" width="100%"></a></td>
+<td valign="top">
+<b><a href="https://github.com/sejunpark07/usv-autonomous-navigation-gcs">Unmanned Surface Vehicle: Autonomy &amp; Ground Control Software</a></b> · <sub>SonarTech, 2023–2025</sub>
+<br><br>LiDAR-based obstacle avoidance on NVIDIA Jetson, MCU motor control, and a ground control station for remote driving, waypoint missions and real-time telemetry. Validated in water-tank tests and sea trials.
+<br><br><sub><code>C/C++</code> <code>CUDA</code> <code>Jetson</code> <code>RTK GNSS/INS</code> <code>LiDAR</code></sub>
+</td>
+</tr>
+</table>
+
 ---
 
 ## 📄 Publications
@@ -70,7 +83,7 @@ I build robots that **learn from data without giving up the guarantees of contro
 | **Agency for Defense Development (ADD)** · Researcher, Ground Technology Research Institute | 2025.09 – present |
 | Mobility control and MPC-based path following for unmanned ground vehicles; co-simulation (MATLAB/Simulink, IPG CarMaker); field testing; DDS-based open-architecture data models | |
 | **SonarTech** · Software Engineer | 2023.12 – 2025.09 |
-| Autonomous navigation for an unmanned surface vehicle (LiDAR + Jetson), GCS software, sonar target detection, CUDA-accelerated sonar processing | |
+| [Autonomous navigation](https://github.com/sejunpark07/usv-autonomous-navigation-gcs) for an unmanned surface vehicle (LiDAR + Jetson), GCS software, sonar target detection, CUDA-accelerated sonar processing | |
 | **Physical Intelligence Lab, Kyungpook National University** · Undergraduate intern → M.S. researcher (advisor: Prof. Sangmoon Lee) | 2021.12 – 2023.12 |
 
 **Education** — M.S. (2024) / B.S. (2022), Electronic & Electrical Engineering, Kyungpook National University (integrated B.S.–M.S. program)
